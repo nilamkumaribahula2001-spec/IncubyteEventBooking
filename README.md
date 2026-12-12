@@ -107,7 +107,8 @@ Open the local URL shown by Vite in your browser.
 | DELETE | /api/events/:id | Delete event (Admin) |
 | POST | /api/events/:id/add-seats | Add seats (Admin) |
 | POST | /api/bookings | Create booking |
-| GET | /api/bookings/my
+| GET | /api/bookings/my | Get my bookings |
+| DELETE | /api/bookings/:id | Cancel booking |
 
 ## Tests
 
