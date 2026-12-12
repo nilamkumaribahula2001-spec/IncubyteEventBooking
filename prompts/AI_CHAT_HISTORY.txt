@@ -1,0 +1,17 @@
+AI Chat History – Incubyte Event Ticket Booking System
+
+This file documents the AI assistance used during the development of this project.
+
+Project: Incubyte Event Ticket Booking System
+Technologies: React, Vite, Node.js, Express, SQL.js, JWT, Jest, Supertest
+
+AI assistance was used for:
+1. Understanding the assignment requirements.
+2. Planning the frontend and backend structure.
+3. Implementing authentication and event APIs.
+4. Developing booking and cancellation functionality.
+5. Debugging errors and improving the user interface.
+6. Writing and reviewing automated tests.
+7. Preparing project documentation.
+
+Note: This is a summary of AI assistance, not a complete transcript of the conversations.
